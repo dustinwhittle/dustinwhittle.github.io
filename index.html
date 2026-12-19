@@ -1,31 +1,164 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <title>dustinwhittle.github.io</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
-</head>
-
-<body>
-
-  <div class="container">
-
-    <header class="header" role="banner">
-      <h1>dustinwhittle.github.io</h1>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+    <title>Dustin Whittle: talks and code</title>
+    <meta name="description" content="Conference talks and open source work by Dustin Whittle.">
+    <meta name="theme-color" content="#e6f3fc" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#12304a" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://dustinwhittle.github.io/">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preload" href="assets/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dustin Whittle: talks and code">
+    <meta property="og:description" content="Conference talks and open source work by Dustin Whittle.">
+    <meta property="og:url" content="https://dustinwhittle.github.io/">
+    <meta property="og:image" content="https://dustinwhittle.github.io/assets/share.png">
+    <meta property="og:image:alt" content="Dustin Whittle, beside a compass">
+    <meta name="twitter:card" content="summary_large_image">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="hero">
+      <div class="wrap">
+        <svg class="compass" viewBox="0 0 64 64" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-linecap="round">
+            <circle cx="32" cy="32" r="27" stroke-width="4"/>
+            <path d="M32 9.5v4M32 50.5v4M9.5 32h4M50.5 32h4" stroke-width="3"/>
+          </g>
+          <g transform="rotate(35 32 32)">
+            <path d="M32 11 39 32H25Z" fill="#3ba3e5"/>
+            <path d="M32 53 39 32H25Z" fill="currentColor"/>
+          </g>
+          <circle class="hub" cx="32" cy="32" r="3.2"/>
+        </svg>
+        <h1>Dustin<br>Whittle</h1>
+        <p class="lead">I build software, fly small planes and travel the long way around.</p>
+        <a class="button" href="https://dustinwhittle.com/">Visit dustinwhittle.com</a>
+      </div>
     </header>
-
-    <nav class="nav" role="navigation">
-    </nav>
-
-    <main class="main" role="main">
+    <main id="main" class="wrap">
+      <section aria-labelledby="talks">
+        <h2 id="talks">Talks</h2>
+        <p class="intro">Slides from conference talks on platforms, performance and PHP. More on <a href="https://speakerdeck.com/dustinwhittle">Speaker Deck</a> and <a href="https://www.slideshare.net/dustin.whittle">SlideShare</a>.</p>
+        <ul class="list">
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/building-platforms-for-developers">Building Platforms for Developers</a>
+            <span class="when">2017</span>
+            <span class="note">CodeMotion and CodeEurope</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/building-moving-experiences-1">Building Moving Experiences</a>
+            <span class="when">2017</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/javascript-at-uber">JavaScript at Uber</a>
+            <span class="when">2017</span>
+            <span class="note">GOTO · <a href="https://www.youtube.com/watch?v=IG9gwgUiqZM">Watch the video</a></span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/scaling-php-9">Scaling PHP</a>
+            <span class="when">2016</span>
+            <span class="note">PHP Bulgaria</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/modern-performance-best-practices-2016">Modern Performance Best Practices</a>
+            <span class="when">2016</span>
+            <span class="note">Velocity</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/modern-frontend-engineering-at-springone2gx">Modern Frontend Engineering</a>
+            <span class="when">2015</span>
+            <span class="note">SpringOne2GX</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/performance-testing-modern-apps">Performance Testing Modern Apps</a>
+            <span class="when">2015</span>
+            <span class="note">DjangoCon</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/appdynamics-unified-monitoring">AppDynamics Unified Monitoring</a>
+            <span class="when">2015</span>
+            <span class="note">Velocity</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/silex-from-micro-to-full-stack-3">Silex: From Micro to Full Stack</a>
+            <span class="when">2014</span>
+            <span class="note">SymfonyLive Berlin</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/oscon-scaling-php-in-the-real-world">Scaling PHP in the Real World</a>
+            <span class="when">2014</span>
+            <span class="note">OSCON</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/why-you-cant-buy-devops-in-a-box">Why You Can’t Buy DevOps in a Box</a>
+            <span class="when">2014</span>
+            <span class="note">Velocity</span>
+          </li>
+          <li>
+            <a href="https://speakerdeck.com/dustinwhittle/the-path-to-symfony-in-the-usa">The Path to Symfony in the USA</a>
+            <span class="when">2011</span>
+            <span class="note">SymfonyLive</span>
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="code">
+        <h2 id="code">Code</h2>
+        <p class="intro">Open source projects I’ve contributed to, with links to my merged pull requests.</p>
+        <ul class="list">
+          <li>
+            <a href="https://github.com/uber/rides-python-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Adustinwhittle">uber/rides-python-sdk</a>
+            <span class="when">12 merged</span>
+            <span class="note">Driver and business APIs, OAuth and example apps for the Python SDK.</span>
+          </li>
+          <li>
+            <a href="https://github.com/symfony/symfony-docs/pulls?q=is%3Apr+is%3Amerged+author%3Adustinwhittle">symfony/symfony-docs</a>
+            <span class="when">3 merged</span>
+            <span class="note">Cookbook guides on autoloading and sessions.</span>
+          </li>
+          <li>
+            <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3Adustinwhittle">symfony/symfony</a>
+            <span class="when">2 merged</span>
+            <span class="note">Class loader fixes in the PHP framework.</span>
+          </li>
+          <li>
+            <a href="https://github.com/gleicon/restmq/pulls?q=is%3Apr+is%3Amerged+author%3Adustinwhittle">gleicon/restmq</a>
+            <span class="when">2 merged</span>
+            <span class="note">Key expiry and a better dashboard for a small message queue.</span>
+          </li>
+          <li>
+            <a href="https://github.com/FriendsOfSymfony/FOSFacebookBundle/pulls?q=is%3Apr+is%3Amerged+author%3Adustinwhittle">FriendsOfSymfony/FOSFacebookBundle</a>
+            <span class="when">1 merged</span>
+            <span class="note">Facebook sessions for Symfony apps. Now archived.</span>
+          </li>
+          <li>
+            <a href="https://github.com/uber/uber-ios-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Adustinwhittle">uber/uber-ios-sdk</a>
+            <span class="when">1 merged</span>
+            <span class="note">A documentation fix for the iOS SDK.</span>
+          </li>
+          <li>
+            <a href="https://github.com/dustinwhittle/dustinwhittle.github.io">dustinwhittle/dustinwhittle.github.io</a>
+            <span class="when">My repo</span>
+            <span class="note">This page: plain HTML and CSS, no scripts and no build step.</span>
+          </li>
+        </ul>
+      </section>
     </main>
-
-    <footer class="footer" role="contentinfo">
+    <footer>
+      <nav class="wrap" aria-label="Elsewhere">
+        <ul>
+          <li><a href="https://dustinwhittle.com/">dustinwhittle.com</a></li>
+          <li><a rel="me" href="https://github.com/dustinwhittle">GitHub</a></li>
+          <li><a rel="me" href="https://www.linkedin.com/in/dustinwhittle">LinkedIn</a></li>
+          <li><a rel="me" href="https://mastodon.social/@DustinWhittle">Mastodon</a></li>
+        </ul>
+      </nav>
     </footer>
-
-  </div>
-
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/js/bootstrap.min.js" integrity="sha384-vBWWzlZJ8ea9aCX4pEW3rVHjgjt7zpkNpZk+02D9phzyeVkE+jo0ieGizqPLForn" crossorigin="anonymous"></script>
-</body>
+  </body>
 </html>

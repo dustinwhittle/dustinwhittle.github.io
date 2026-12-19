@@ -1,0 +1,246 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("assets/bricolage-grotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("assets/atkinson-hyperlegible-next.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#fbf8f2, #0b1622);
+  --line: light-dark(#e4e0d8, #24364a);
+  --ink: light-dark(#0d1321, #eef3f8);
+  --muted: light-dark(#4a5262, #a9b6c6);
+  --sky: light-dark(#3ba3e5, #5bb6ef);
+  --link: light-dark(#155e95, #8fcbf5);
+  --sky-soft: light-dark(#e6f3fc, #12304a);
+  --wash-mid: light-dark(#f4fafd, #0e1d2c);
+  --sea-soft: light-dark(#e9f6ee, #133325);
+  --action: light-dark(#14344f, #a9c4dc);
+  --on-action: light-dark(#ffffff, #0b1622);
+  --display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible Next", ui-sans-serif, system-ui, sans-serif;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+}
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.125rem / 1.6 var(--body);
+  text-size-adjust: none;
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+h1,
+h2 {
+  font-family: var(--display);
+  text-wrap: balance;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--link);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip {
+  position: absolute;
+  left: var(--gutter);
+  top: -4rem;
+  z-index: 1;
+  padding: 0.5rem 1rem;
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+.wrap {
+  max-width: 68rem;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.hero {
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--sky-soft), var(--wash-mid) 45%, var(--sea-soft));
+}
+
+.hero .wrap {
+  position: relative;
+  padding-block: clamp(4rem, 13vw, 9rem);
+}
+
+.compass {
+  position: absolute;
+  right: -6rem;
+  top: 50%;
+  width: min(30rem, 62vw);
+  translate: 0 -50%;
+  color: var(--ink);
+}
+
+.hub {
+  fill: var(--paper);
+}
+
+h1 {
+  position: relative;
+  font-size: clamp(3.5rem, 13vw, 7rem);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+}
+
+.lead {
+  position: relative;
+  max-width: 25ch;
+  margin-top: 1.5rem;
+  font-size: clamp(1.25rem, 2.6vw, 1.5rem);
+  line-height: 1.45;
+}
+
+.button {
+  position: relative;
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 999px;
+  background: var(--action);
+  color: var(--on-action);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding-block: clamp(3rem, 7vw, 5rem);
+}
+
+section + section {
+  border-top: 1px solid var(--line);
+}
+
+h2 {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.intro {
+  max-width: 60ch;
+  margin-top: 0.75rem;
+  color: var(--muted);
+}
+
+.list {
+  margin-top: 2rem;
+}
+
+.list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.1rem 1.5rem;
+  align-items: baseline;
+  padding-block: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.list li > a {
+  justify-self: start;
+  font-size: 1.1875rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.list span {
+  color: var(--muted);
+}
+
+.list .note {
+  grid-column: 1 / -1;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding-block: 2.5rem;
+}
+
+footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+footer a {
+  display: inline-block;
+  padding-block: 0.35rem;
+}
+
+@media (max-width: 44rem) {
+  .hero .wrap {
+    padding-block: 3rem 3.5rem;
+  }
+
+  .compass {
+    position: static;
+    display: block;
+    width: 5rem;
+    margin: 0 0 1.5rem -0.4rem;
+    translate: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .button {
+    border: 1px solid;
+  }
+}
+
+@media print {
+  .compass,
+  .skip {
+    display: none;
+  }
+}
